@@ -172,8 +172,8 @@ img { display: block; max-width: 100%; }
 
 .festival-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 1.5rem; }
 .festival-card__image-wrap { aspect-ratio: 1.62 / 1; }
-.festival-card--poster .festival-card__image-wrap { aspect-ratio: 1.15 / 1; background: #dcecf1; }
-.festival-card--poster img { object-fit: contain; }
+.festival-card--poster .festival-card__image-wrap { aspect-ratio: 1.5 / 1; }
+.festival-card--poster img { object-fit: cover; }
 .festival-card__body { padding-top: 1.2rem; }
 .festival-card__body .eyebrow { font-size: .6rem; }
 .festival-card h3 { margin-top: .38rem; font-size: 1.8rem; }
