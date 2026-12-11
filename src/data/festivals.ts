@@ -22,8 +22,8 @@ export const festivals = [
 		name: 'Barangay Fiesta Season',
 		season: 'Throughout the year · Dates vary',
 		description: 'Across the city, neighborhood fiestas make space for food, faith, music, and the pleasure of welcoming visitors.',
-		image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'A festive community gathering around a long table',
+		image: '/barangay-fiesta-dancers.png',
+		imageAlt: 'Festival dancers in colorful costumes performing at a Cadiz celebration',
 	},
 	{
 		number: '04',
