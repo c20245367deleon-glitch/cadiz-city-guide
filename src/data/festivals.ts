@@ -30,7 +30,7 @@ export const festivals = [
 		name: 'Holy Week Observances',
 		season: 'March or April · Dates vary',
 		description: 'Seasonal religious observances bring communities together. Visitors are welcome to observe respectfully; event details vary each year.',
-		image: 'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'A historic church and its surrounding community',
+		image: '/santo-nino-parish-cadiz.png',
+		imageAlt: 'Santo Niño Parish Church decorated for a celebration in Cadiz City',
 	},
 ];
