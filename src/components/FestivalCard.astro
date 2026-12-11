@@ -15,7 +15,7 @@ interface Props {
 const { festival } = Astro.props;
 ---
 
-<article class="festival-card reveal">
+<article class={`festival-card reveal${festival.number === '01' ? ' festival-card--poster' : ''}`}>
 	<div class="festival-card__image-wrap">
 		<img src={festival.image} alt={festival.imageAlt} loading="lazy" />
 		<span class="festival-card__number">{festival.number}</span>

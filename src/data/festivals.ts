@@ -1,11 +1,13 @@
+export const dinagsaFestivalImage = '/dinagsa-festival-2027.png';
+
 export const festivals = [
 	{
 		number: '01',
 		name: 'Dinagsa Festival',
 		season: 'January · Annual city celebration',
 		description: 'Cadiz’s signature festival brings color, music, street dancing, and devotion together. Confirm the current program and dates before travelling.',
-		image: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'A joyful outdoor festival crowd beneath colorful lights',
+		image: dinagsaFestivalImage,
+		imageAlt: 'Dinagsa Festival 2027 celebration in Cadiz City beneath colorful pennants',
 	},
 	{
 		number: '02',
