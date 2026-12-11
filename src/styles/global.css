@@ -208,6 +208,8 @@ img { display: block; max-width: 100%; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 .contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--muted); opacity: .8; }
 .contact-form .button { justify-self: start; cursor: pointer; }
+.contact-form .button:disabled { cursor: wait; opacity: .65; }
+.contact-form__honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .form-note { margin: -.5rem 0 0; color: var(--muted); font-size: .65rem; }
 .reveal { opacity: 1; }
 

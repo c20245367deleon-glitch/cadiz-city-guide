@@ -1,12 +1,12 @@
-<form class="contact-form" id="visitor-form">
+<form class="contact-form" id="visitor-form" action="/api/contact" method="POST">
 	<div class="form-grid">
 		<label>
 			<span>Your name</span>
-			<input name="name" type="text" autocomplete="name" placeholder="How should we address you?" required />
+			<input name="name" type="text" autocomplete="name" maxlength="100" placeholder="How should we address you?" required />
 		</label>
 		<label>
 			<span>Email address</span>
-			<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+			<input name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required />
 		</label>
 	</div>
 	<label>
@@ -21,18 +21,51 @@
 	</label>
 	<label>
 		<span>Your message</span>
-		<textarea name="message" rows="5" placeholder="Tell us what you’d like to know..." required></textarea>
+		<textarea name="message" rows="5" minlength="5" maxlength="5000" placeholder="Tell us what you’d like to know..." required></textarea>
 	</label>
-	<button class="button button--dark" type="submit">Prepare inquiry <span aria-hidden="true">↗</span></button>
-	<p class="form-note" id="form-note" role="status" aria-live="polite">Demo form only — messages are not sent or stored.</p>
+	<div class="contact-form__honeypot" aria-hidden="true">
+		<label>Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off" /></label>
+	</div>
+	<button class="button button--dark" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+	<p class="form-note" id="form-note" role="status" aria-live="polite">Your inquiry will be sent by email. Please don’t include sensitive personal information.</p>
 </form>
 
 <script>
 	const visitorForm = document.querySelector<HTMLFormElement>('#visitor-form');
 	const formNote = document.querySelector<HTMLElement>('#form-note');
+	const submitButton = visitorForm?.querySelector<HTMLButtonElement>('button[type="submit"]');
+
 	visitorForm?.addEventListener('submit', (event) => {
 		event.preventDefault();
 		if (!visitorForm.reportValidity()) return;
-		if (formNote) formNote.textContent = 'Thanks for your interest in Cadiz City. This demo form is not connected, so your message was not sent.';
+
+		if (submitButton) submitButton.disabled = true;
+		if (formNote) formNote.textContent = 'Sending your inquiry…';
+
+		void fetch(visitorForm.action, {
+			method: 'POST',
+			body: new FormData(visitorForm),
+			headers: { Accept: 'application/json' },
+		})
+			.then(async (response) => {
+				const result = await response.json().catch(() => ({}));
+				if (!response.ok) {
+					throw new Error(
+						typeof result.message === 'string'
+							? result.message
+							: 'We could not send your inquiry. Please try again.',
+					);
+				}
+				window.location.assign('/thanks');
+			})
+			.catch((error: unknown) => {
+				if (formNote) {
+					formNote.textContent =
+						error instanceof Error
+							? error.message
+							: 'We could not send your inquiry. Please try again.';
+				}
+				if (submitButton) submitButton.disabled = false;
+			});
 	});
 </script>
