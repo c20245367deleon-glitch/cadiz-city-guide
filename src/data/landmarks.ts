@@ -29,7 +29,7 @@ export const landmarks = [
 		category: 'City pause',
 		description: 'A shady place to catch your breath, meet friends, and take in the everyday rhythm of the city.',
 		image: '/cadiz-city-park.png',
-		imageAlt: 'A display of a large fish sculpture in a palm-lined city park',
+		imageAlt: 'Palm-lined Cadiz City Park with benches, paths, and gardens',
 	},
 	{
 		number: '05',
