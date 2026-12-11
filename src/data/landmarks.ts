@@ -28,8 +28,8 @@ export const landmarks = [
 		name: 'Cadiz City Park',
 		category: 'City pause',
 		description: 'A shady place to catch your breath, meet friends, and take in the everyday rhythm of the city.',
-		image: 'https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'A leafy public park with a walking path',
+		image: '/cadiz-city-park.png',
+		imageAlt: 'A display of a large fish sculpture in a palm-lined city park',
 	},
 	{
 		number: '05',
