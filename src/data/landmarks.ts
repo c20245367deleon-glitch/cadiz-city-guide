@@ -4,8 +4,8 @@ export const landmarks = [
 		name: 'Lakawon Island',
 		category: 'Island escape',
 		description: 'A pale ribbon of sand and clear water off the coast. Check boat schedules and sea conditions before setting out.',
-		image: 'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'A tropical island edged by clear blue water',
+		image: '/lakawon-island.png',
+		imageAlt: 'Aerial view of Lakawon Island’s beach huts, pier, and turquoise water',
 	},
 	{
 		number: '02',
