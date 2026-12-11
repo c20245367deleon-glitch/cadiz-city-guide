@@ -12,8 +12,8 @@ export const landmarks = [
 		name: 'Cadiz Viejo Watchtower Ruins',
 		category: 'Local history',
 		description: 'A glimpse of the coast’s layered past. Ask locally about safe access and the site’s current condition before visiting.',
-		image: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'Old stone ruins surrounded by greenery',
+		image: '/cadiz-viejo-watchtower.png',
+		imageAlt: 'Stone watchtower standing on a grassy hillside beneath a clear sky',
 	},
 	{
 		number: '03',
