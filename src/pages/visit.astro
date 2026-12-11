@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Section from '../components/Section.astro';
+import ContactForm from '../components/ContactForm.astro';
+---
+
+<BaseLayout
+	title="Visitor Guide — Cadiz City Guide"
+	description="Plan a trip to Cadiz City with practical travel information, seasonal tips, and a visitor inquiry form."
+>
+	<main id="main">
+		<PageHeader
+			kicker="A few helpful details"
+			title="Getting here<br />is the easy part."
+			description="A little preparation leaves more time for the sea breeze, slow lunches, and the stories you came to find."
+			image="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=90"
+			imageAlt="Blue-green sea meeting the coast"
+		/>
+		<Section eyebrow="Before you go" title="The useful things.">
+			<div class="info-grid">
+				<article class="info-card reveal">
+					<span class="info-card__number">01 / Getting here</span>
+					<h3>Take the road north.</h3>
+					<p>Cadiz City is in northern Negros Occidental. From Bacolod, travel by road via the Negros Occidental–San Carlos route; bus and van schedules vary by operator. For Lakawon, ask locally about the current route to the boat terminal and sea conditions.</p>
+				</article>
+				<article class="info-card reveal">
+					<span class="info-card__number">02 / When to visit</span>
+					<h3>Follow the forecast.</h3>
+					<p>Dry-season months are often more convenient for outdoor plans, while Dinagsa Festival takes place in January. The Philippines’ weather can shift—check the forecast and sea advisories before booking island activities.</p>
+				</article>
+				<article class="info-card reveal">
+					<span class="info-card__number">03 / Local help</span>
+					<h3>Ask before you head out.</h3>
+					<p>For event calendars, access guidance, and transport details, contact the Cadiz City tourism office through the City Government of Cadiz. Tourism office hours are not verified in this guide, so check directly with the city before travelling.</p>
+				</article>
+			</div>
+		</Section>
+		<section class="inquiry-section">
+			<div class="inquiry-section__copy reveal">
+				<p class="eyebrow">We’re glad you’re curious</p>
+				<h2>What would you<br /><em>like to know?</em></h2>
+				<p>Use the form to prepare a trip-planning question or share feedback about this guide. This demo form does not send or store messages.</p>
+				<div class="inquiry-aside"><span aria-hidden="true">✳</span><p>For accurate schedules and local arrangements, please confirm details with the City Government of Cadiz before travelling.</p></div>
+			</div>
+			<div class="inquiry-section__form"><ContactForm /></div>
+		</section>
+	</main>
+</BaseLayout>

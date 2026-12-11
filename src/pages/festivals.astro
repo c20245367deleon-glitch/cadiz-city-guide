@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Section from '../components/Section.astro';
+import FestivalCard from '../components/FestivalCard.astro';
+import { festivals } from '../data/festivals';
+---
+
+<BaseLayout
+	title="Festivals & Culture — Cadiz City Guide"
+	description="Discover Dinagsa Festival and the community traditions that bring Cadiz City together."
+>
+	<main id="main">
+		<PageHeader
+			kicker="When the city gathers"
+			title="Come for the<br />celebration."
+			description="A calendar shaped by faith, music, and community. Come curious, join in gently, and make room for the moment."
+			image="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=2000&q=90"
+			imageAlt="An outdoor festival lit up after dark"
+		/>
+		<Section eyebrow="A year of gathering" title="Mark the moment.">
+			<div class="festival-grid">
+				{festivals.map((festival) => <FestivalCard festival={festival} />)}
+			</div>
+			<p class="local-note"><span aria-hidden="true">✳</span> Festival dates and programs may change. Check with the city tourism office before making travel arrangements.</p>
+		</Section>
+		<section class="etiquette">
+			<div class="etiquette__intro reveal">
+				<p class="eyebrow">A thoughtful guest</p>
+				<h2>Travel gently.<br /><em>Celebrate together.</em></h2>
+				<p>Festivals are living traditions, shaped by the people who call Cadiz home. A little care goes a long way.</p>
+			</div>
+			<div class="etiquette__list">
+				<article class="etiquette-item reveal"><span>01</span><div><h3>Ask before you photograph</h3><p>Be especially considerate around ceremonies, performers, and children.</p></div></article>
+				<article class="etiquette-item reveal"><span>02</span><div><h3>Follow local guidance</h3><p>Respect procession routes, restricted areas, and the direction of event organizers.</p></div></article>
+				<article class="etiquette-item reveal"><span>03</span><div><h3>Leave the place as you found it</h3><p>Use waste bins, bring a refillable bottle, and keep the shoreline clean.</p></div></article>
+				<article class="etiquette-item reveal"><span>04</span><div><h3>Plan for people and weather</h3><p>Arrive early, stay hydrated, and check transport and event updates before you go.</p></div></article>
+			</div>
+		</section>
+	</main>
+</BaseLayout>
