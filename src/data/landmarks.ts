@@ -44,7 +44,7 @@ export const landmarks = [
 		name: 'Cadiz Fish Port',
 		category: 'Coastal life',
 		description: 'Get a feel for the city’s connection to the sea. Respect working areas and follow port access guidance.',
-		image: 'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'Fishing boats and a coastline under a bright sky',
+		image: '/cadiz-fish-port.png',
+		imageAlt: 'Rock breakwater and harbor pier beside calm water under a cloudy sky',
 	},
 ];
