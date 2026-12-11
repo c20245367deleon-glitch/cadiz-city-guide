@@ -11,11 +11,11 @@ export const festivals = [
 	},
 	{
 		number: '02',
-		name: 'Pahanungod',
-		season: 'Community tradition · Dates vary',
-		description: 'A local gathering rooted in shared tradition and community spirit. Ask the city tourism desk for this year’s schedule and visitor guidance.',
-		image: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'A community celebration with people gathered together',
+		name: 'Dinagsa Street Dancing',
+		season: 'January · Part of Dinagsa Festival',
+		description: 'Colorful street-dance performances bring Cadiz’s Dinagsa Festival to life. Check with the city tourism desk for this year’s parade schedule.',
+		image: '/barangay-fiesta-dancers.png',
+		imageAlt: 'Dinagsa Festival dancers performing in colorful costumes',
 	},
 	{
 		number: '03',
