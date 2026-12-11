@@ -22,8 +22,8 @@ export const festivals = [
 		name: 'Barangay Fiesta Season',
 		season: 'Throughout the year · Dates vary',
 		description: 'Across the city, neighborhood fiestas make space for food, faith, music, and the pleasure of welcoming visitors.',
-		image: '/barangay-fiesta-dancers.png',
-		imageAlt: 'Festival dancers in colorful costumes performing at a Cadiz celebration',
+		image: '/pannakan-festival.png',
+		imageAlt: 'Pannakan Festival guide image showing dancers and a church in Luna, La Union',
 	},
 	{
 		number: '04',
