@@ -1,0 +1,22 @@
+---
+interface Props {
+	id?: string;
+	eyebrow: string;
+	title: string;
+	linkHref?: string;
+	linkText?: string;
+}
+
+const { id, eyebrow, title, linkHref, linkText } = Astro.props;
+---
+
+<section class="section-shell" id={id}>
+	<div class="section-heading reveal">
+		<div>
+			<p class="eyebrow">{eyebrow}</p>
+			<h2>{title}</h2>
+		</div>
+		{linkHref && linkText && <a class="text-link section-heading__link" href={linkHref}>{linkText} <span aria-hidden="true">→</span></a>}
+	</div>
+	<slot />
+</section>

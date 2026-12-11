@@ -1,0 +1,38 @@
+<form class="contact-form" id="visitor-form">
+	<div class="form-grid">
+		<label>
+			<span>Your name</span>
+			<input name="name" type="text" autocomplete="name" placeholder="How should we address you?" required />
+		</label>
+		<label>
+			<span>Email address</span>
+			<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+		</label>
+	</div>
+	<label>
+		<span>What can we help with?</span>
+		<select name="topic" required>
+			<option value="" disabled selected>Select a topic</option>
+			<option value="trip-planning">Trip planning</option>
+			<option value="local-event">Local events</option>
+			<option value="feedback">Visitor feedback</option>
+			<option value="other">Something else</option>
+		</select>
+	</label>
+	<label>
+		<span>Your message</span>
+		<textarea name="message" rows="5" placeholder="Tell us what you’d like to know..." required></textarea>
+	</label>
+	<button class="button button--dark" type="submit">Prepare inquiry <span aria-hidden="true">↗</span></button>
+	<p class="form-note" id="form-note" role="status" aria-live="polite">Demo form only — messages are not sent or stored.</p>
+</form>
+
+<script>
+	const visitorForm = document.querySelector<HTMLFormElement>('#visitor-form');
+	const formNote = document.querySelector<HTMLElement>('#form-note');
+	visitorForm?.addEventListener('submit', (event) => {
+		event.preventDefault();
+		if (!visitorForm.reportValidity()) return;
+		if (formNote) formNote.textContent = 'Thanks for your interest in Cadiz City. This demo form is not connected, so your message was not sent.';
+	});
+</script>
