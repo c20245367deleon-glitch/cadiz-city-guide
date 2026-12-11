@@ -2,6 +2,11 @@
 
 A multi-page cultural heritage, local tourism, and festival guide to Cadiz City, Negros Occidental. Built with Astro, Tailwind CSS v4, and GSAP.
 
+## Live links
+
+- Website: https://cadiz-city-guide.vercel.app
+- Public source repository: https://github.com/c20245367deleon-glitch/cadiz-city-guide
+
 ## Pages
 
 - `/` — destination introduction and featured highlights
