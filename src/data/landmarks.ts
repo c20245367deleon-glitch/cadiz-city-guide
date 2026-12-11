@@ -36,8 +36,8 @@ export const landmarks = [
 		name: 'Cadiz Public Plaza',
 		category: 'Community landmark',
 		description: 'A familiar town-center gathering place. Visit in the late afternoon to see the city wind down outdoors.',
-		image: 'https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85',
-		imageAlt: 'A lively town square at dusk',
+		image: '/cadiz-public-plaza.png',
+		imageAlt: 'Cadiz City Hall illuminated at night behind benches and palm trees',
 	},
 	{
 		number: '06',
